@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T10:51:12.937Z",
+  "last_updated": "2026-11-29T11:06:13.112Z",
   "features": [
     {
       "type": "Feature",
@@ -40,50 +40,6 @@
             [
               127.933,
               1.75
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "qualifier": "ERUPTION MT MARAPI",
-        "firName": "WIIF JAKARTA",
-        "top": 12000,
-        "dir": "NE",
-        "spd": "15",
-        "warnaStatus": "ORANYE",
-        "validTimeFrom": "29 Nov 2026, 14.00 WIB",
-        "forecast": {}
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              100.4,
-              -0.45
-            ],
-            [
-              100.35,
-              -0.317
-            ],
-            [
-              100.7,
-              0.017
-            ],
-            [
-              100.983,
-              -0.133
-            ],
-            [
-              100.933,
-              -0.45
-            ],
-            [
-              100.4,
-              -0.45
             ]
           ]
         ]
