@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T17:36:12.298Z",
+  "last_updated": "2026-11-29T21:21:14.037Z",
   "features": [
     {
       "type": "Feature",
@@ -8,9 +8,9 @@
         "firName": "WAAF UJUNG PANDANG",
         "top": 7000,
         "dir": "S",
-        "spd": "10",
+        "spd": "5",
         "warnaStatus": "KUNING",
-        "validTimeFrom": "29 Nov 2026, 21.50 WIB",
+        "validTimeFrom": "30 Nov 2026, 03.50 WIB",
         "forecast": {}
       },
       "geometry": {
@@ -18,28 +18,28 @@
         "coordinates": [
           [
             [
-              127.933,
-              1.75
+              127.917,
+              1.767
             ],
             [
-              128.083,
-              1.35
+              128.167,
+              1.367
             ],
             [
-              127.933,
-              1.25
+              127.95,
+              1.217
             ],
             [
-              127.75,
-              1.383
+              127.683,
+              1.3
             ],
             [
               127.85,
-              1.733
+              1.75
             ],
             [
-              127.933,
-              1.75
+              127.917,
+              1.767
             ]
           ]
         ]
@@ -84,46 +84,6 @@
             [
               112.967,
               -8.117
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "qualifier": "ERUPTION MT KARANGETANG",
-        "firName": "WAAF UJUNG PANDANG",
-        "top": 8000,
-        "dir": "SW",
-        "spd": "5",
-        "warnaStatus": "KUNING",
-        "validTimeFrom": "29 Nov 2026, 22.00 WIB",
-        "forecast": {}
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              125.4,
-              2.883
-            ],
-            [
-              125.5,
-              2.817
-            ],
-            [
-              125.367,
-              2.4
-            ],
-            [
-              125.033,
-              2.567
-            ],
-            [
-              125.4,
-              2.883
             ]
           ]
         ]
