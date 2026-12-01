@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T10:36:17.943Z",
+  "last_updated": "2026-12-01T11:06:27.691Z",
   "features": [
     {
       "type": "Feature",
@@ -55,10 +55,10 @@
         "qualifier": "ERUPTION MT IBU",
         "firName": "WAAF UJUNG PANDANG",
         "top": 7000,
-        "dir": "SE",
+        "dir": "E",
         "spd": "10",
         "warnaStatus": "KUNING",
-        "validTimeFrom": "1 Des 2026, 11.40 WIB",
+        "validTimeFrom": "1 Des 2026, 17.40 WIB",
         "forecast": {}
       },
       "geometry": {
@@ -66,28 +66,32 @@
         "coordinates": [
           [
             [
-              127.55,
-              1.483
+              127.567,
+              1.5
             ],
             [
               127.617,
-              1.567
+              1.55
             ],
             [
-              128.183,
+              128.017,
               1.6
             ],
             [
-              128.15,
+              128.083,
+              1.333
+            ],
+            [
+              127.933,
               1.217
             ],
             [
-              127.767,
-              1.133
+              127.633,
+              1.367
             ],
             [
-              127.55,
-              1.483
+              127.567,
+              1.5
             ]
           ]
         ]
