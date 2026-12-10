@@ -1,4 +1,2 @@
 latitude,longitude,bright_ti4,scan,track,acq_date,acq_time,satellite,instrument,confidence,version,bright_ti5,frp,daynight,waktu_tarik_wib,kategori_tingkat
--1.4542,127.43407,367,0.32,0.55,2026-12-09,1630,N20,VIIRS,h,2.0NRT,289.52,7.2,N,2026-12-10 05:52:46,Tinggi
--8.17102,138.40137,334.39,0.53,0.42,2026-12-09,1630,N20,VIIRS,n,2.0NRT,289.63,6.98,N,2026-12-10 05:52:46,Sedang
-0.48117,128.00383,307.05,0.63,0.54,2026-12-09,1628,N20,VIIRS,n,2.0NRT,289.77,5.37,N,2026-12-10 05:52:46,Sedang
+-8.06671,140.75699,335.87,0.6,0.7,2026-12-10,325,N20,VIIRS,n,2.0NRT,287.2,8.11,D,2026-12-10 14:46:02,Sedang
