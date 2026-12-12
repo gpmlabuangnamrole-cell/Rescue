@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T11:06:15.985Z",
+  "last_updated": "2026-12-12T15:21:18.299Z",
   "features": [
     {
       "type": "Feature",
@@ -92,9 +92,9 @@
         "firName": "WAAF UJUNG PANDANG",
         "top": 8000,
         "dir": "W",
-        "spd": "10",
+        "spd": "15",
         "warnaStatus": "KUNING",
-        "validTimeFrom": "12 Des 2026, 15.30 WIB",
+        "validTimeFrom": "12 Des 2026, 21.40 WIB",
         "forecast": {}
       },
       "geometry": {
@@ -106,20 +106,20 @@
               1.633
             ],
             [
-              125.5,
-              0.733
+              125.517,
+              0.517
             ],
             [
-              125.367,
-              0.967
+              125.15,
+              1.083
             ],
             [
-              126.2,
-              2.1
+              126.317,
+              2.067
             ],
             [
-              126.9,
-              2.133
+              126.933,
+              2.083
             ],
             [
               127.933,
