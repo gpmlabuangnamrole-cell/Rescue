@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T17:32:16.354Z",
+  "last_updated": "2026-12-12T17:34:56.853Z",
   "features": [
     {
       "type": "Feature",
@@ -11,7 +11,9 @@
         "spd": "5",
         "warnaStatus": "ORANYE",
         "validTimeFrom": "12 Des 2026, 22.40 WIB",
-        "forecast": {}
+        "forecast": {
+          "+6": "S0750 E11300 - S0817\r\nE11314 - S0825 E11259 - S0825 E11244 - S0758 E11239"
+        }
       },
       "geometry": {
         "type": "Polygon",
@@ -55,7 +57,9 @@
         "spd": "15",
         "warnaStatus": "KUNING",
         "validTimeFrom": "12 Des 2026, 23.40 WIB",
-        "forecast": {}
+        "forecast": {
+          "+6": "N0127 E12741 - N0103\r\nE12635 - N0142 E12630 - N0133 E12741"
+        }
       },
       "geometry": {
         "type": "Polygon",
