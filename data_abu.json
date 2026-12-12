@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T17:06:12.290Z",
+  "last_updated": "2026-12-12T17:32:16.354Z",
   "features": [
     {
       "type": "Feature",
@@ -95,7 +95,11 @@
         "spd": "15",
         "warnaStatus": "KUNING",
         "validTimeFrom": "12 Des 2026, 21.40 WIB",
-        "forecast": {}
+        "forecast": {
+          "+6": "N0139 E12758 - N0038\r\nE12522 - N0126 E12506 - N0210 E12618 - N0149 E12756",
+          "+12": "N0138 E12758 - N0038\r\nE12522 - N0126 E12507 - N0210 E12619 - N0150 E12756",
+          "+18": "N0138 E12758 - N0038\r\nE12522 - N0125 E12507 - N0210 E12619 - N0150 E12755"
+        }
       },
       "geometry": {
         "type": "Polygon",
