@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T16:06:13.751Z",
+  "last_updated": "2026-12-13T17:21:19.093Z",
   "features": [
     {
       "type": "Feature",
@@ -10,7 +10,7 @@
         "dir": "SW",
         "spd": "10",
         "warnaStatus": "KUNING",
-        "validTimeFrom": "13 Des 2026, 17.40 WIB",
+        "validTimeFrom": "13 Des 2026, 23.40 WIB",
         "forecast": {
           "+6": "N0127 E12741 - N0103\r\nE12635 - N0142 E12630 - N0133 E12741"
         }
@@ -24,12 +24,12 @@
               1.45
             ],
             [
-              126.75,
-              0.933
+              126.983,
+              0.95
             ],
             [
-              126.583,
-              1.533
+              126.783,
+              1.467
             ],
             [
               127.667,
@@ -126,46 +126,6 @@
             [
               113.033,
               -8.25
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "qualifier": "ERUPTION MT KARANGETANG",
-        "firName": "WAAF UJUNG PANDANG",
-        "top": 7000,
-        "dir": "W",
-        "spd": "10",
-        "warnaStatus": "KUNING",
-        "validTimeFrom": "13 Des 2026, 18.00 WIB",
-        "forecast": {}
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              125.467,
-              2.767
-            ],
-            [
-              125.067,
-              2.567
-            ],
-            [
-              124.983,
-              2.833
-            ],
-            [
-              125.45,
-              2.833
-            ],
-            [
-              125.467,
-              2.767
             ]
           ]
         ]
