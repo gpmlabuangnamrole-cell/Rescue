@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T21:51:17.365Z",
+  "last_updated": "2026-12-15T22:51:13.987Z",
   "features": [
     {
       "type": "Feature",
@@ -97,54 +97,6 @@
     {
       "type": "Feature",
       "properties": {
-        "qualifier": "ERUPTION MT MARAPI",
-        "firName": "WIIF JAKARTA",
-        "top": 17000,
-        "dir": "NW",
-        "spd": "15",
-        "warnaStatus": "ORANYE",
-        "validTimeFrom": "15 Des 2026, 23.20 WIB",
-        "forecast": {
-          "+6": "S0020 E10033 - S0027\r\nE10031 - S0035 E09947 - S0015 E09944 - N0002 E09955",
-          "+12": "S0020 E10033 - S0028\r\nE10031 - S0034 E09948 - S0013 E09944 - N0003 E09956",
-          "+18": "S0020 E10033 - S0027\r\nE10032 - S0040 E09955 - S0020 E09945 - S0000 E09956"
-        }
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              100.517,
-              -0.467
-            ],
-            [
-              99.8,
-              -0.6
-            ],
-            [
-              99.733,
-              -0.333
-            ],
-            [
-              99.883,
-              -0.017
-            ],
-            [
-              100.55,
-              -0.333
-            ],
-            [
-              100.517,
-              -0.467
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "qualifier": "ERUPTION MT KARANGETANG",
         "firName": "WAAF UJUNG PANDANG",
         "top": 10000,
@@ -177,6 +129,54 @@
             [
               125.433,
               2.767
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "qualifier": "ERUPTION MT DUKONO",
+        "firName": "WAAF UJUNG PANDANG",
+        "top": 8000,
+        "dir": "SW",
+        "spd": "10",
+        "warnaStatus": "KUNING",
+        "validTimeFrom": "16 Des 2026, 05.10 WIB",
+        "forecast": {}
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.933,
+              1.7
+            ],
+            [
+              127.383,
+              1.183
+            ],
+            [
+              126.883,
+              0.367
+            ],
+            [
+              126.25,
+              0.617
+            ],
+            [
+              126.75,
+              1.417
+            ],
+            [
+              127.9,
+              1.75
+            ],
+            [
+              127.933,
+              1.7
             ]
           ]
         ]
