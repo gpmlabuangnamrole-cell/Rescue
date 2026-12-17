@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T05:07:00.347Z",
+  "last_updated": "2026-12-17T09:56:56.342Z",
   "features": [
     {
       "type": "Feature",
@@ -7,10 +7,10 @@
         "qualifier": "ERUPTION MT SEMERU",
         "firName": "WAAF UJUNG PANDANG",
         "top": 15000,
-        "dir": "SW",
-        "spd": "5",
+        "dir": "W",
+        "spd": "10",
         "warnaStatus": "ORANYE",
-        "validTimeFrom": "17 Des 2026, 10.10 WIB",
+        "validTimeFrom": "17 Des 2026, 16.00 WIB",
         "forecast": {}
       },
       "geometry": {
@@ -18,28 +18,28 @@
         "coordinates": [
           [
             [
-              112.983,
-              -8.117
+              112.967,
+              -8.15
             ],
             [
               112.633,
-              -8.383
+              -8.3
             ],
             [
-              112.433,
-              -8.2
+              112.467,
+              -8.133
             ],
             [
-              112.55,
-              -7.967
+              112.617,
+              -7.917
             ],
             [
-              112.95,
-              -8.017
+              112.967,
+              -8.033
             ],
             [
-              112.983,
-              -8.117
+              112.967,
+              -8.15
             ]
           ]
         ]
@@ -54,7 +54,7 @@
         "dir": "SW",
         "spd": "10",
         "warnaStatus": "KUNING",
-        "validTimeFrom": "17 Des 2026, 10.20 WIB",
+        "validTimeFrom": "17 Des 2026, 16.20 WIB",
         "forecast": {}
       },
       "geometry": {
@@ -66,15 +66,19 @@
               1.467
             ],
             [
-              127.25,
-              1.233
+              127.383,
+              1.167
             ],
             [
-              127.083,
-              1.417
+              127.117,
+              1.3
             ],
             [
-              127.2,
+              127.183,
+              1.567
+            ],
+            [
+              127.567,
               1.633
             ],
             [
