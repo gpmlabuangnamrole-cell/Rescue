@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T15:42:33.313Z",
+  "last_updated": "2026-12-18T15:51:12.256Z",
   "features": [
     {
       "type": "Feature",
@@ -40,6 +40,94 @@
             [
               128.083,
               1.733
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "qualifier": "ERUPTION MT IBU",
+        "firName": "WAAF UJUNG PANDANG",
+        "top": 7000,
+        "dir": "SW",
+        "spd": "10",
+        "warnaStatus": "KUNING",
+        "validTimeFrom": "18 Des 2026, 22.20 WIB",
+        "forecast": {}
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.717,
+              1.5
+            ],
+            [
+              127.417,
+              1.033
+            ],
+            [
+              127.117,
+              1.067
+            ],
+            [
+              127.067,
+              1.35
+            ],
+            [
+              127.65,
+              1.583
+            ],
+            [
+              127.717,
+              1.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "qualifier": "ERUPTION MT SEMERU",
+        "firName": "WAAF UJUNG PANDANG",
+        "top": 15000,
+        "dir": "W",
+        "spd": "5",
+        "warnaStatus": "ORANYE",
+        "validTimeFrom": "18 Des 2026, 21.50 WIB",
+        "forecast": {}
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.983,
+              -8.15
+            ],
+            [
+              112.45,
+              -8.267
+            ],
+            [
+              112.35,
+              -8
+            ],
+            [
+              112.617,
+              -7.75
+            ],
+            [
+              113,
+              -8.05
+            ],
+            [
+              112.983,
+              -8.15
             ]
           ]
         ]
