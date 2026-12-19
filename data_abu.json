@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T16:21:25.243Z",
+  "last_updated": "2026-12-19T21:21:12.989Z",
   "features": [
     {
       "type": "Feature",
@@ -84,50 +84,6 @@
             [
               128.083,
               1.75
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "qualifier": "ERUPTION MT SEMERU",
-        "firName": "WAAF UJUNG PANDANG",
-        "top": 15000,
-        "dir": "NW",
-        "spd": "15",
-        "warnaStatus": "ORANYE",
-        "validTimeFrom": "19 Des 2026, 21.50 WIB",
-        "forecast": {}
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              112.933,
-              -8.167
-            ],
-            [
-              112.35,
-              -8
-            ],
-            [
-              112.45,
-              -7.65
-            ],
-            [
-              112.783,
-              -7.6
-            ],
-            [
-              113.017,
-              -8.083
-            ],
-            [
-              112.933,
-              -8.167
             ]
           ]
         ]
