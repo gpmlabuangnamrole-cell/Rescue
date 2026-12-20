@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T09:51:13.626Z",
+  "last_updated": "2026-12-20T10:21:13.327Z",
   "features": [
     {
       "type": "Feature",
@@ -147,10 +147,10 @@
         "qualifier": "ERUPTION MT KARANGETANG",
         "firName": "WAAF UJUNG PANDANG",
         "top": 10000,
-        "dir": "SW",
-        "spd": "5",
+        "dir": "S",
+        "spd": "10",
         "warnaStatus": "ORANYE",
-        "validTimeFrom": "20 Des 2026, 10.50 WIB",
+        "validTimeFrom": "20 Des 2026, 17.10 WIB",
         "forecast": {}
       },
       "geometry": {
@@ -158,27 +158,27 @@
         "coordinates": [
           [
             [
-              125.4,
+              125.367,
               2.85
             ],
             [
               125.483,
-              2.8
+              2.817
             ],
             [
               125.5,
-              2.25
-            ],
-            [
-              125.033,
               2.15
             ],
             [
-              124.917,
-              2.583
+              125.067,
+              2
             ],
             [
-              125.4,
+              124.833,
+              2.433
+            ],
+            [
+              125.367,
               2.85
             ]
           ]
