@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T03:51:12.987Z",
+  "last_updated": "2026-12-20T04:21:11.968Z",
   "features": [
     {
       "type": "Feature",
@@ -84,6 +84,98 @@
             [
               127.717,
               1.467
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "qualifier": "ERUPTION MT DUKONO",
+        "firName": "WAAF UJUNG PANDANG",
+        "top": 7000,
+        "dir": "SW",
+        "spd": "10",
+        "warnaStatus": "KUNING",
+        "validTimeFrom": "20 Des 2026, 10.50 WIB",
+        "forecast": {}
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.9,
+              1.767
+            ],
+            [
+              127.967,
+              1.7
+            ],
+            [
+              127.65,
+              1.367
+            ],
+            [
+              127.383,
+              0.683
+            ],
+            [
+              126.65,
+              0.85
+            ],
+            [
+              127.05,
+              1.55
+            ],
+            [
+              127.9,
+              1.767
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "qualifier": "ERUPTION MT KARANGETANG",
+        "firName": "WAAF UJUNG PANDANG",
+        "top": 10000,
+        "dir": "SW",
+        "spd": "5",
+        "warnaStatus": "ORANYE",
+        "validTimeFrom": "20 Des 2026, 10.50 WIB",
+        "forecast": {}
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              125.4,
+              2.85
+            ],
+            [
+              125.483,
+              2.8
+            ],
+            [
+              125.5,
+              2.25
+            ],
+            [
+              125.033,
+              2.15
+            ],
+            [
+              124.917,
+              2.583
+            ],
+            [
+              125.4,
+              2.85
             ]
           ]
         ]
