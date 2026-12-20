@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-19T21:51:12.095Z",
+  "last_updated": "2026-12-20T03:21:12.010Z",
   "features": [
     {
       "type": "Feature",
       "properties": {
-        "qualifier": "ERUPTION MT DUKONO",
+        "qualifier": "ERUPTION MT SEMERU",
         "firName": "WAAF UJUNG PANDANG",
-        "top": 7000,
-        "dir": "SW",
-        "spd": "5",
-        "warnaStatus": "KUNING",
-        "validTimeFrom": "19 Des 2026, 22.50 WIB",
+        "top": 16000,
+        "dir": "NW",
+        "spd": "10",
+        "warnaStatus": "ORANYE",
+        "validTimeFrom": "20 Des 2026, 09.50 WIB",
         "forecast": {}
       },
       "geometry": {
@@ -18,28 +18,28 @@
         "coordinates": [
           [
             [
-              128.083,
-              1.75
+              112.9,
+              -8.167
             ],
             [
-              127.617,
-              0.367
+              112.483,
+              -7.983
             ],
             [
-              126.817,
-              0.4
+              112.617,
+              -7.7
             ],
             [
-              126.6,
-              1.083
+              112.95,
+              -7.717
             ],
             [
-              127.867,
-              1.9
+              113,
+              -8.1
             ],
             [
-              128.083,
-              1.75
+              112.9,
+              -8.167
             ]
           ]
         ]
