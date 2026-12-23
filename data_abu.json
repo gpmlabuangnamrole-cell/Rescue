@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T22:51:12.972Z",
+  "last_updated": "2026-12-23T23:36:13.137Z",
   "features": [
     {
       "type": "Feature",
@@ -84,6 +84,50 @@
             [
               112.85,
               -8.183
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "qualifier": "ERUPTION MT DUKONO",
+        "firName": "WAAF UJUNG PANDANG",
+        "top": 7000,
+        "dir": "NW",
+        "spd": "10",
+        "warnaStatus": "KUNING",
+        "validTimeFrom": "24 Des 2026, 06.00 WIB",
+        "forecast": {}
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              128,
+              1.733
+            ],
+            [
+              127.95,
+              1.583
+            ],
+            [
+              127.1,
+              1.55
+            ],
+            [
+              127,
+              2.05
+            ],
+            [
+              127.467,
+              2.317
+            ],
+            [
+              128,
+              1.733
             ]
           ]
         ]
