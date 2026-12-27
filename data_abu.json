@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T15:06:11.962Z",
+  "last_updated": "2026-12-27T16:51:23.082Z",
   "features": [
     {
       "type": "Feature",
@@ -50,11 +50,11 @@
       "properties": {
         "qualifier": "ERUPTION MT SEMERU",
         "firName": "WAAF UJUNG PANDANG",
-        "top": 15000,
+        "top": 16000,
         "dir": "SE",
         "spd": "5",
         "warnaStatus": "ORANYE",
-        "validTimeFrom": "27 Des 2026, 17.20 WIB",
+        "validTimeFrom": "27 Des 2026, 23.20 WIB",
         "forecast": {}
       },
       "geometry": {
@@ -62,19 +62,19 @@
         "coordinates": [
           [
             [
-              112.85,
+              112.867,
               -8.033
             ],
             [
-              113.25,
-              -8.017
+              113.317,
+              -8.05
             ],
             [
               113.317,
-              -8.367
+              -8.383
             ],
             [
-              113.033,
+              112.983,
               -8.517
             ],
             [
@@ -82,7 +82,7 @@
               -8.133
             ],
             [
-              112.85,
+              112.867,
               -8.033
             ]
           ]
@@ -128,46 +128,6 @@
             [
               127.967,
               1.65
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "qualifier": "ERUPTION MT KARANGETANG",
-        "firName": "WAAF UJUNG PANDANG",
-        "top": 9000,
-        "dir": "SW",
-        "spd": "10",
-        "warnaStatus": "KUNING",
-        "validTimeFrom": "27 Des 2026, 17.20 WIB",
-        "forecast": {}
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              125.483,
-              2.75
-            ],
-            [
-              125.033,
-              2.233
-            ],
-            [
-              124.717,
-              2.8
-            ],
-            [
-              125.417,
-              2.883
-            ],
-            [
-              125.483,
-              2.75
             ]
           ]
         ]
