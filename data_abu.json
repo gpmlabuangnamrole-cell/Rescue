@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T16:36:13.728Z",
+  "last_updated": "2026-12-29T16:51:12.117Z",
   "features": [
     {
       "type": "Feature",
@@ -10,7 +10,7 @@
         "dir": "SE",
         "spd": "10",
         "warnaStatus": "ORANYE",
-        "validTimeFrom": "29 Des 2026, 17.20 WIB",
+        "validTimeFrom": "29 Des 2026, 23.20 WIB",
         "forecast": {}
       },
       "geometry": {
@@ -142,7 +142,7 @@
         "dir": "SW",
         "spd": "5",
         "warnaStatus": "ORANYE",
-        "validTimeFrom": "29 Des 2026, 17.30 WIB",
+        "validTimeFrom": "29 Des 2026, 23.30 WIB",
         "forecast": {}
       },
       "geometry": {
