@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T16:51:12.549Z",
+  "last_updated": "2026-12-31T18:51:15.348Z",
   "features": [
     {
       "type": "Feature",
@@ -98,7 +98,7 @@
         "dir": "SW",
         "spd": "10",
         "warnaStatus": "KUNING",
-        "validTimeFrom": "31 Des 2026, 20.40 WIB",
+        "validTimeFrom": "1 Jan 2027, 01.30 WIB",
         "forecast": {}
       },
       "geometry": {
@@ -107,7 +107,7 @@
           [
             [
               127.683,
-              1.517
+              1.533
             ],
             [
               127.633,
@@ -127,7 +127,7 @@
             ],
             [
               127.683,
-              1.517
+              1.533
             ]
           ]
         ]
