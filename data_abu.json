@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T14:51:12.429Z",
+  "last_updated": "2027-01-01T15:06:12.387Z",
   "features": [
     {
       "type": "Feature",
@@ -128,6 +128,50 @@
             [
               127.633,
               1.533
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "qualifier": "ERUPTION MT KARANGETANG",
+        "firName": "WAAF UJUNG PANDANG",
+        "top": 8000,
+        "dir": "SW",
+        "spd": "10",
+        "warnaStatus": "KUNING",
+        "validTimeFrom": "1 Jan 2027, 21.20 WIB",
+        "forecast": {}
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              125.45,
+              2.783
+            ],
+            [
+              125.383,
+              2.417
+            ],
+            [
+              125.067,
+              2.383
+            ],
+            [
+              124.883,
+              2.667
+            ],
+            [
+              125.383,
+              2.833
+            ],
+            [
+              125.45,
+              2.783
             ]
           ]
         ]
