@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T03:36:13.897Z",
+  "last_updated": "2027-01-02T04:51:13.557Z",
   "features": [
     {
       "type": "Feature",
@@ -10,7 +10,7 @@
         "dir": "NW",
         "spd": "10",
         "warnaStatus": "ORANYE",
-        "validTimeFrom": "2 Jan 2027, 05.20 WIB",
+        "validTimeFrom": "2 Jan 2027, 11.20 WIB",
         "forecast": {}
       },
       "geometry": {
@@ -26,16 +26,12 @@
               -8.167
             ],
             [
-              112.483,
-              -8.067
+              112.517,
+              -7.983
             ],
             [
-              112.483,
+              112.8,
               -7.7
-            ],
-            [
-              112.817,
-              -7.683
             ],
             [
               112.983,
