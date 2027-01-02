@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T10:51:12.723Z",
+  "last_updated": "2027-01-02T12:21:16.035Z",
   "features": [
     {
       "type": "Feature",
@@ -90,11 +90,11 @@
       "properties": {
         "qualifier": "ERUPTION MT IBU",
         "firName": "WAAF UJUNG PANDANG",
-        "top": 6000,
+        "top": 7000,
         "dir": "SW",
-        "spd": "10",
+        "spd": "5",
         "warnaStatus": "KUNING",
-        "validTimeFrom": "2 Jan 2027, 14.00 WIB",
+        "validTimeFrom": "2 Jan 2027, 18.30 WIB",
         "forecast": {}
       },
       "geometry": {
